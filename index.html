@@ -1,0 +1,197 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <!-- CSS -->
+  <link rel="stylesheet" type="text/css" href="style.css">
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+  <title>Like A Gamer</title>
+</head>
+<body class="bg-secondary text-light">
+
+  <!-- Navbar -->
+  <nav class="navbar navbar-expand-lg navbar-dark bg-dark shadow">
+    <div class="container">
+      <a class="navbar-brand fw-bold" href="#">🎲 Like A Gamer</a>
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarContent">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+      <div class="collapse navbar-collapse" id="navbarContent">
+        <ul class="navbar-nav ms-auto">
+          <li class="nav-item"><a class="nav-link active" href="Pagina_Jogo.html">Home</a></li>
+          <li class="nav-item"><a class="nav-link" href="#">Notícias</a></li>
+          <li class="nav-item"><a class="nav-link" href="pagina_lancamento.html">Lançamentos</a></li>
+          <li class="nav-item"><a class="nav-link" href="pagina_catalogo.html">Catálogo</a></li>
+        </ul>
+        <form class="d-flex ms-3">
+          <input class="form-control me-2" type="search" placeholder="Buscar jogos...">
+          <button class="btn btn-outline-light">Buscar</button>
+        </form>
+      </div>
+    </div>
+  </nav><br>
+
+  <h1 class="text-center mb-4">🎮 Tudo sobre Jogos</h1>
+
+<!-- Carrossel -->
+<div id="carouselExample" class="carousel slide mt-3 container shadow rounded" data-bs-ride="carousel">
+  <div class="carousel-inner rounded">
+    <!-- Slide 1 -->
+    <div class="carousel-item active">
+      <img src="https://cdn.ome.lt/q-WGl7GrjLijH3nDL8F8Sg0x-Fg=/1200x630/smart/extras/conteudos/BANNER_SITE_GAMES_2025_tYANhBX.png" class="d-block carousel-img" alt="Jogo 1">
+      <div class="carousel-caption d-none d-md-block caption-fade">
+        <h5>Jogo em destaque</h5>
+        <p>Descubra os lançamentos mais esperados!</p>
+      </div>
+    </div>
+
+    <!-- Slide 2 -->
+    <div class="carousel-item">
+      <img src="https://www.nintendo.com/eu/media/images/news_12/2025/august_39/upcominggamesaugust2025/16x9_HP_NSwitch2_UpcomingGames_August_PT_pt.jpg" class="d-block carousel-img" alt="Jogo 2">
+      <div class="carousel-caption d-none d-md-block caption-fade">
+        <h5>Novidades da Semana</h5>
+        <p>Fique por dentro dos jogos que acabaram de ser lançados.</p>
+      </div>
+    </div>
+
+    <!-- Slide 3 -->
+    <div class="carousel-item">
+      <img src="https://sociedadegeek.com.br/wp-content/uploads/2025/06/20250603_1519_image.png" class="d-block carousel-img" alt="Jogo 3">
+      <div class="carousel-caption d-none d-md-block caption-fade">
+        <h5>Top Mais Jogados</h5>
+        <p>Conheça os games favoritos da comunidade gamer.</p>
+      </div>
+    </div>
+
+    <!-- Slide 4 -->
+    <div class="carousel-item">
+      <img src="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEg3iNq_L_FChRELg92fEZAUgMRvWkeE0MhKxdj7RLAEsOsD2ut_1pNdhrZfFagraAhLiMDz85MRgXrn8cHGZQukYa4u_gRcx38uymrzK0dCe9ce_Xtx3tt8xol-_almMGd8uieYCCIVblmtXx9UTYrxfar1dz7AKnTCyuQXmX0LrVq431BgopTZswDpuahS/s4096/Summer_Game_Fest_2024_Devolver_Xbox_Guerrilla_PC_Gamer_Future.jpeg" class="d-block carousel-img" alt="Jogo 4">
+      <div class="carousel-caption d-none d-md-block caption-fade">
+        <h5>Eventos e Torneios</h5>
+        <p>Participe de campeonatos e desafios online.</p>
+      </div>
+    </div>
+
+    <!-- Slide 5 -->
+    <div class="carousel-item">
+      <img src="https://t.ctcdn.com.br/djoAEhyPpP7qOYc15iZdNPETn4Y=/1200x675/smart/i856311.jpeg" class="d-block carousel-img" alt="Jogo 5">
+      <div class="carousel-caption d-none d-md-block caption-fade">
+        <h5>Dicas e Truques</h5>
+        <p>Aprimore suas habilidades com nossas dicas exclusivas.</p>
+      </div>
+    </div>
+  </div>
+
+  <!-- Controles -->
+  <button class="carousel-control-prev" type="button" data-bs-target="#carouselExample" data-bs-slide="prev">
+    <span class="carousel-control-prev-icon"></span>
+    <span class="visually-hidden">Anterior</span>
+  </button>
+  <button class="carousel-control-next" type="button" data-bs-target="#carouselExample" data-bs-slide="next">
+    <span class="carousel-control-next-icon"></span>
+    <span class="visually-hidden">Próximo</span>
+  </button>
+</div>
+
+<!-- Cards -->
+<div class="container my-5">
+  <div class="row justify-content-center g-4">
+    
+    <!-- Card 1: Perfil Gamer -->
+    <div class="col-md-6 col-lg-4">
+      <div class="card h-100 shadow-sm">
+        <img width="300" height="240" src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSZ3cBiARJg1egC2VxmbWSilAwhMDIJON5sBjRtHmMqI-Vs2aul5_TVZ-H9aiKm1dS3wcw&usqp=CAU" class="card-img-top" alt="Perfil Gamer">
+        <div class="card-body">
+          <h5 class="card-title">Perfil Gamer</h5>
+          <p class="card-text">Acesse e personalize seu perfil, conquistas e estatísticas de jogos.</p>
+          <a href="perfil-gamer.html" class="btn btn-primary">Ver Perfil</a>
+        </div>
+      </div>
+    </div>
+
+    <!-- Card 2: Ranking de Jogos -->
+    <div class="col-md-6 col-lg-4">
+      <div class="card h-100 shadow-sm">
+        <img width="300" height="240" src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR2ORJi0vFSzKwNBhmopJ9ild-1icpQ4cgLo_94tNvaR7FZz2w1A4MsuYMfk45XzlHLsq8&usqp=CAU" class="card-img-top" alt="Ranking de Jogos">
+        <div class="card-body">
+          <h5 class="card-title">Ranking de Jogos</h5>
+          <p class="card-text">Confira os jogos mais populares e as pontuações da comunidade gamer.</p>
+          <a href="pagina_ranking.html" class="btn btn-primary">Ver Ranking</a>
+        </div>
+      </div>
+    </div>
+
+  </div>
+</div>
+
+  <!-- Formulário -->
+  <div class="container my-5">
+    <div class="card shadow-lg border-0">
+      <div class="card-body p-4">
+        <h1 class="text-center mb-4">Conte mais sobre você</h1>
+        <form>
+          <div class="mb-3">
+            <label class="form-label">Nome</label>
+            <input type="text" class="form-control" placeholder="Digite seu nome" required autofocus>
+          </div>
+
+          <div class="row">
+            <div class="col-md-4 mb-3">
+              <label class="form-label">Idade</label>
+              <input type="number" class="form-control" min="1" max="120">
+            </div>
+            <div class="col-md-4 mb-3">
+              <label class="form-label">Data de nascimento</label>
+              <input type="date" class="form-control">
+            </div>
+            <div class="col-md-4 mb-3">
+              <label class="form-label">Horário favorito</label>
+              <input type="time" class="form-control">
+            </div>
+          </div>
+
+          <div class="mb-3">
+            <label class="form-label">Cor favorita</label>
+            <input type="color" class="form-control form-control-color">
+          </div>
+
+          <div class="mb-3">
+            <p class="form-label">Gênero</p>
+            <div class="form-check form-check-inline">
+              <input class="form-check-input" type="radio" name="genero" value="feminino">
+              <label class="form-check-label">Feminino</label>
+            </div>
+            <div class="form-check form-check-inline">
+              <input class="form-check-input" type="radio" name="genero" value="masculino">
+              <label class="form-check-label">Masculino</label>
+            </div>
+            <div class="form-check form-check-inline">
+              <input class="form-check-input" type="radio" name="genero" value="outro">
+              <label class="form-check-label">Outro</label>
+            </div>
+          </div>
+
+          <div class="mb-3">
+            <label class="form-label">Quais jogos mais gosta?</label>
+            <textarea class="form-control" rows="3" placeholder="Digite sua resposta..."></textarea>
+          </div>
+
+          <div class="mb-3">
+            <label class="form-label">Nível de satisfação (0-10)</label>
+            <input type="range" class="form-range" min="0" max="10">
+          </div>
+
+          <div class="d-flex justify-content-center gap-3">
+            <button type="submit" class="btn btn-primary px-4">Enviar</button>
+            <button type="reset" class="btn btn-danger px-4">Limpar</button>
+          </div>
+        </form>
+      </div>
+    </div>
+  </div>
+
+  <!-- JS Bootstrap -->
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>

@@ -1,0 +1,177 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Like A Gamer</title>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.0/font/bootstrap-icons.css">
+  <style>
+    /* Banner e avatar */
+    .banner {
+      width: 100%;
+      height: 250px;
+      background: url('https://s.zst.com.br/cms-assets/2024/07/jogo-roblox-celular.webp') center/cover no-repeat;
+      position: relative;
+    }
+    .avatar {
+      width: 150px;
+      height: 150px;
+      border-radius: 50%;
+      border: 5px solid rgb(0, 0, 0);
+      position: absolute;
+      bottom: -75px;
+      left: 30px;
+    }
+    .profile-header {
+      margin-top: 100px;
+    }
+    /* Jogos favoritos */
+    .jogo {
+      width: 60px;
+      height: 60px;
+      border-radius: 10px;
+      margin-right: 10px;
+    }
+    /* Conquistas */
+    .medalha {
+      font-size: 2rem;
+      margin-right: 15px;
+    }
+    /* Amigos */
+    .amigo {
+      width: 50px;
+      height: 50px;
+      border-radius: 50%;
+      margin-right: 10px;
+    }
+    /* Galeria */
+    .screenshot {
+      width: 100%;
+      height: 150px;
+      object-fit: cover;
+      border-radius: 8px;
+    }
+  </style>
+</head>
+<body>
+
+ <!-- Navbar -->
+  <nav class="navbar navbar-expand-lg navbar-dark bg-dark shadow">
+    <div class="container">
+      <a class="navbar-brand fw-bold" href="#">🎲 Like A Gamer</a>
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarContent">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+      <div class="collapse navbar-collapse" id="navbarContent">
+        <ul class="navbar-nav ms-auto">
+          <li class="nav-item"><a class="nav-link active" href="Pagina_Jogo.html">Home</a></li>
+          <li class="nav-item"><a class="nav-link" href="#">Notícias</a></li>
+          <li class="nav-item"><a class="nav-link" href="pagina_lancamento.html">Lançamentos</a></li>
+          <li class="nav-item"><a class="nav-link" href="pagina_catalogo.html">Catálogo</a></li>
+        </ul>
+        <form class="d-flex ms-3">
+          <input class="form-control me-2" type="search" placeholder="Buscar jogos...">
+          <button class="btn btn-outline-light">Buscar</button>
+        </form>
+      </div>
+    </div>
+  </nav>
+
+  <!-- Banner + Avatar -->
+  <div class="banner">
+    <img src="https://img.freepik.com/vector-gratis/nino-sonriente-capucha_1308-178004.jpg?semt=ais_hybrid&w=740" alt="Avatar" class="avatar">
+  </div>
+
+  <!-- Perfil principal -->
+  <div class="container profile-header">
+    <div class="row">
+      <div class="col-md-8">
+        <h2>Vinícios_02</h2>
+        <p>Apaixonado por RPGs e FPS online.</p>
+        <p><strong>Nível:</strong> Lendário | <strong>Localização:</strong> Brasil</p>
+      </div>
+      <div class="col-md-4 text-md-end">
+        <button class="btn btn-primary"><i class="bi bi-person-fill"></i> Seguir</button>
+      </div>
+    </div>
+
+    <hr>
+
+    <!-- Jogos favoritos -->
+    <h4>Jogos Favoritos</h4>
+    <div class="d-flex mb-4">
+      <img src="https://tm.ibxk.com.br/2024/10/24/24100721663056.jpg" class="jogo" alt="Jogo 1">
+      <img src="https://www.clickjogos.com.br/_next/image?url=http://cj.ibxk.com.br/2023/02/02/02145406549003.png&w=2048&q=75" class="jogo" alt="Jogo 2">
+      <img src="https://ffesportsbr.com.br/wp-content/uploads/2024/01/jogo-subway-surfers.png" class="jogo" alt="Jogo 3">
+      <img src="https://files.tecnoblog.net/wp-content/uploads/2020/12/10_jogos_pc_horizon_chase-700x350.jpg" class="jogo" alt="Jogo 4">
+    </div>
+
+    <!-- Conquistas -->
+    <h4>Conquistas</h4>
+    <div class="mb-4">
+      <i class="bi bi-trophy-fill medalha text-warning" title="Medalha de Ouro"></i>
+      <i class="bi bi-trophy-fill medalha text-secondary" title="Medalha de Prata"></i>
+      <i class="bi bi-trophy-fill medalha text-danger" title="Medalha de Bronze"></i>
+      <i class="bi bi-star-fill medalha text-info" title="Conquista Especial"></i>
+    </div>
+
+    <!-- Estatísticas -->
+    <h4>Estatísticas</h4>
+    <div class="row mb-4">
+      <div class="col-md-3">
+        <div class="card text-center shadow-sm">
+          <div class="card-body">
+            <h5 class="card-title">Vitórias</h5>
+            <p class="card-text">150</p>
+          </div>
+        </div>
+      </div>
+      <div class="col-md-3">
+        <div class="card text-center shadow-sm">
+          <div class="card-body">
+            <h5 class="card-title">Derrotas</h5>
+            <p class="card-text">30</p>
+          </div>
+        </div>
+      </div>
+      <div class="col-md-3">
+        <div class="card text-center shadow-sm">
+          <div class="card-body">
+            <h5 class="card-title">Kills</h5>
+            <p class="card-text">500</p>
+          </div>
+        </div>
+      </div>
+      <div class="col-md-3">
+        <div class="card text-center shadow-sm">
+          <div class="card-body">
+            <h5 class="card-title">Missões</h5>
+            <p class="card-text">75</p>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Amigos -->
+    <h4>Amigos</h4>
+    <div class="d-flex mb-4">
+      <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRZZHUSAcv4NBgYV_7n8P1DA14gUZjwrmAzG4VUpKPkVra6-kijr7ULNrCX73FeW46EU2o&usqp=CAU" class="amigo" alt="Amigo 1">
+      <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRdy4tsfxykKWIKGCuFuvZQr902x0VueMPHCwINx_v_HJiXkYdUsEyIk-Q32m2DZuODVAk&usqp=CAU" class="amigo" alt="Amigo 2">
+      <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTautWOOxWawVlomns3l0znyHh-8qNykxet9fcyfvbg_flKAQE97ixLSQ--IxSSgedZPds&usqp=CAU" class="amigo" alt="Amigo 3">
+      <img src="https://img.freepik.com/vetores-gratis/jovem-sorridente-com-oculos_1308-174373.jpg" class="amigo" alt="Amigo 4">
+    </div>
+
+    <!-- Galeria de screenshots -->
+    <h4>Galeria</h4>
+    <div class="row g-3 mb-5">
+      <div class="col-md-3"><img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS2wpz4QkuKvBA991k9Bci3oJUFBH-SZ6-Sig&s" class="screenshot" alt="Screenshot 1"></div>
+      <div class="col-md-3"><img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRpz3z4NuSvmB-i6RJinrMVKAe1Yuk30klKLg&s" class="screenshot" alt="Screenshot 2"></div>
+      <div class="col-md-3"><img src="https://cdn.prod.website-files.com/655f52818826ea793aa6f7f1/665a296e8620a5d4ea82dca5_jogos-eletronicos-no-brasil-propriedade-industrial.png" class="screenshot" alt="Screenshot 3"></div>
+      <div class="col-md-3"><img src="https://imag.malavida.com/mvimgbig/download-fs/encounter-strike-27657-5.jpg" class="screenshot" alt="Screenshot 4"></div>
+    </div>
+  </div>
+
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>
